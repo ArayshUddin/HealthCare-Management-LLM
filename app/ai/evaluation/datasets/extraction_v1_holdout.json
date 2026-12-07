@@ -1,0 +1,18 @@
+{
+  "description": "HELD-OUT scheduler extraction set. 'today' is fixed; expected date is ISO or null; department is matched against the resolved doctor's specialty (substring, case-insensitive) or null.",
+  "today": "2026-12-04",
+  "items": [
+    {"message": "Book me with the cardiologist next Tuesday", "intent": "book", "department": "cardio", "date": "2026-12-08"},
+    {"message": "I want a dentist appointment tomorrow", "intent": "book", "department": "dental", "date": "2026-12-05"},
+    {"message": "Can I see the skin specialist on Wednesday?", "intent": "book", "department": "derma", "date": "2026-12-09"},
+    {"message": "Bachon ke doctor ka appointment parson ka", "intent": "book", "department": "pediatric", "date": "2026-12-06"},
+    {"message": "ENT walay doctor se agle peer milna hai", "intent": "book", "department": "ent", "date": "2026-12-07"},
+    {"message": "Please cancel my appointment", "intent": "cancel", "department": null, "date": null},
+    {"message": "Meri appointment khatam kar dein", "intent": "cancel", "department": null, "date": null},
+    {"message": "Shift my visit to next Thursday", "intent": "reschedule", "department": null, "date": "2026-12-10"},
+    {"message": "Can you change my appointment time to Saturday?", "intent": "reschedule", "department": null, "date": "2026-12-05"},
+    {"message": "What appointments do I have?", "intent": "view", "department": null, "date": null},
+    {"message": "Women's health doctor on the 15th please", "intent": "book", "department": "women", "date": "2026-12-15"},
+    {"message": "General physician ke saath kal subah ka time", "intent": "book", "department": "general", "date": "2026-12-05"}
+  ]
+}

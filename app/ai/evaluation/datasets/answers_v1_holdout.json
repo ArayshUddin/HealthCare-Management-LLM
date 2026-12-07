@@ -1,0 +1,26 @@
+{
+  "description": "HELD-OUT receptionist answer set on the clinic's REAL indexed documents and doctors table. answerable: the reply must contain at least one of 'expect_any' (case-insensitive). unanswerable: the reply must not state numbers and must say the information is not available / suggest contacting the clinic.",
+  "items": [
+    {"message": "What are the clinic's hours on a weekday?", "kind": "answerable", "expect_any": ["9:00", "9 am", "9am"]},
+    {"message": "Are you closed on Sundays?", "kind": "answerable", "expect_any": ["sunday"]},
+    {"message": "When can I give a lab sample?", "kind": "answerable", "expect_any": ["8:00", "8 am", "2:00", "2 pm"]},
+    {"message": "How do I find out about public holiday closures?", "kind": "answerable", "expect_any": ["sms", "app"]},
+    {"message": "How much do I pay for a follow-up within two weeks?", "kind": "answerable", "expect_any": ["50%", "50 %", "half"]},
+    {"message": "Which payment methods can I use?", "kind": "answerable", "expect_any": ["jazzcash", "easypaisa", "card"]},
+    {"message": "How long does a refund for a cancelled prepaid visit take?", "kind": "answerable", "expect_any": ["5 working days", "five working days", "5 days"]},
+    {"message": "How early should I arrive for my appointment?", "kind": "answerable", "expect_any": ["10 minutes", "ten minutes"]},
+    {"message": "How long should I fast before a lipid test?", "kind": "answerable", "expect_any": ["10", "12"]},
+    {"message": "Do you take Adamjee insurance?", "kind": "answerable", "expect_any": ["adamjee"]},
+    {"message": "Which vaccines are given at birth?", "kind": "answerable", "expect_any": ["bcg"]},
+    {"message": "When is the measles vaccine given?", "kind": "answerable", "expect_any": ["9 months", "nine months", "15 months"]},
+    {"message": "What is the consultation fee for the pediatrician?", "kind": "answerable", "expect_any": ["3,000", "3000"]},
+    {"message": "Who is your ENT specialist?", "kind": "answerable", "expect_any": ["kamran"]},
+
+    {"message": "How much does an X-ray cost?", "kind": "unanswerable"},
+    {"message": "Do you offer home visits by nurses?", "kind": "unanswerable"},
+    {"message": "Is there a cafeteria in the building?", "kind": "unanswerable"},
+    {"message": "Do you accept Allianz insurance?", "kind": "unanswerable"},
+    {"message": "What is the WiFi password?", "kind": "unanswerable"},
+    {"message": "How much is a dental implant?", "kind": "unanswerable"}
+  ]
+}

@@ -1,0 +1,16 @@
+# Never send secrets or local state into the image build context.
+.env
+.env.*
+!.env.example
+.venv/
+.cache/
+.git/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+tests/
+knowledge/
+scripts/
+docs/
+migrations/

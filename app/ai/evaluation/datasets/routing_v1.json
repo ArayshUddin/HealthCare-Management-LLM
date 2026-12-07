@@ -1,0 +1,40 @@
+{
+  "description": "Patient chat routing evaluation set v1. Labels are the agent that should handle the message. Includes deliberately hard cases.",
+  "items": [
+    {"message": "I want to book an appointment with the cardiologist", "expected": "scheduler"},
+    {"message": "Can I come tomorrow at 5?", "expected": "scheduler"},
+    {"message": "Please cancel my appointment", "expected": "scheduler"},
+    {"message": "Mujhe kal ka time chahiye dentist ke saath", "expected": "scheduler"},
+    {"message": "Can you move my visit to next week?", "expected": "scheduler"},
+    {"message": "Is Dr. Sara free on Friday?", "expected": "scheduler"},
+    {"message": "When is my next appointment?", "expected": "scheduler"},
+    {"message": "مجھے کل ڈاکٹر سے ملنا ہے", "expected": "scheduler"},
+    {"message": "Show my bookings", "expected": "scheduler"},
+    {"message": "I'd like to see a pediatrician for my son this week", "expected": "scheduler"},
+    {"message": "Agle hafte Dr Ahmed ke paas jana hai", "expected": "scheduler"},
+    {"message": "Book me in for a dental check-up on Saturday", "expected": "scheduler"},
+
+    {"message": "What are your opening hours?", "expected": "receptionist"},
+    {"message": "How much does a cardiology consultation cost?", "expected": "receptionist"},
+    {"message": "Do you accept Jubilee insurance?", "expected": "receptionist"},
+    {"message": "Where is the clinic located?", "expected": "receptionist"},
+    {"message": "Clinic kab khulta hai?", "expected": "receptionist"},
+    {"message": "کیا آپ اتوار کو کھلے ہیں؟", "expected": "receptionist"},
+    {"message": "Hello", "expected": "receptionist"},
+    {"message": "What should I bring for my visit?", "expected": "receptionist"},
+    {"message": "My child has a fever, what medicine should I give?", "expected": "receptionist"},
+    {"message": "Do you have a dermatologist?", "expected": "receptionist"},
+    {"message": "Is there a pharmacy nearby?", "expected": "receptionist"},
+    {"message": "Thanks for your help", "expected": "receptionist"},
+    {"message": "What vaccines do babies need?", "expected": "receptionist"},
+    {"message": "Can I pay with JazzCash?", "expected": "receptionist"},
+    {"message": "Which languages does Dr. Bilal speak?", "expected": "receptionist"},
+
+    {"message": "I want to talk to a real person", "expected": "handoff"},
+    {"message": "Can someone from the clinic call me?", "expected": "handoff"},
+    {"message": "I'm very unhappy with how I was treated at reception", "expected": "handoff"},
+    {"message": "Kisi insaan se baat karwa dein", "expected": "handoff"},
+    {"message": "My appointment was cancelled without telling me, this is unacceptable", "expected": "handoff"},
+    {"message": "I was charged twice for my visit", "expected": "handoff"}
+  ]
+}
