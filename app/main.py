@@ -161,6 +161,14 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         redoc_url="/redoc" if docs else None,
         openapi_url="/openapi.json" if docs else None,
     )
+
+    @application.get("/", include_in_schema=False)
+    async def root() -> dict[str, str]:
+        return {
+            "message": "Clinic AI backend is running.",
+            "health": f"{app_settings.api_v1_prefix}/ai/health",
+        }
+
     origins = [o.strip() for o in app_settings.cors_origins.split(",") if o.strip()]
     if origins:
         # Bearer tokens, not cookies: credentials are not needed.
